@@ -1,0 +1,42 @@
+---
+title: "How I Built This Website with Next.js, Vercel & a Hostinger Domain"
+description: "A behind-the-scenes look at how this site is built — a fast, free-to-host setup using Next.js on Vercel with a custom domain from Hostinger."
+date: "2026-11-12"
+category: "Guides"
+tags: ["nextjs", "vercel", "hostinger", "website", "behind the scenes"]
+---
+
+People often ask what this website runs on. Here's the full setup — it's fast, secure, and costs almost nothing to run beyond the domain name.
+
+## The stack
+
+| Part | Tool | Cost |
+|---|---|---|
+| Domain name | Hostinger | ~yearly domain fee |
+| Framework | Next.js | Free (open source) |
+| Hosting | Vercel | Free (Hobby plan) |
+| Code storage | GitHub | Free |
+| Articles | Markdown (MDX) files | Free |
+
+## Why this setup?
+
+- **Speed:** Pages are pre-built and served from a global CDN, so they load almost instantly. Fast sites rank better and convert better.
+- **Security:** No database or admin panel to hack, and HTTPS is automatic.
+- **Low cost:** Vercel's free plan is more than enough for a content site.
+- **Simple publishing:** Writing a new article is as easy as adding a Markdown file and pushing to GitHub — Vercel redeploys automatically.
+
+## Connecting a Hostinger domain to Vercel
+
+1. Add your domain in **Vercel → Project → Settings → Domains**.
+2. In **Hostinger → Domains → DNS / Nameservers**, add the records Vercel shows you — typically an `A` record for the root domain and a `CNAME` record for `www`.
+3. Wait for DNS to propagate (usually minutes, sometimes a few hours). Vercel issues an SSL certificate automatically.
+
+<AffiliateButton id="hostinger">Get your domain on Hostinger →</AffiliateButton>
+
+<Callout type="note">
+Not a developer? A website builder like Hostinger's or Webflow is a great no-code alternative. See our guide to the [best website builders for beginners](/blog/best-website-builders-beginners).
+</Callout>
+
+## What's next
+
+I'll keep improving the site and sharing what I learn along the way. If you have questions about the setup, feel free to [get in touch](/contact).
