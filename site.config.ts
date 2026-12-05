@@ -4,25 +4,25 @@
 
 export const siteConfig = {
   // Brand / site name shown in the header, titles, and footer
-  name: "ToolStack Insider",
+  name: "SaaS Wisely",
   // Short tagline under the logo and in search results
-  tagline: "Honest reviews of the SaaS & AI tools that grow online businesses",
+  tagline: "Choose SaaS & AI tools wisely — honest reviews for creators and builders",
   description:
-    "In-depth, hands-on reviews, comparisons, and guides for SaaS, AI, and productivity tools — helping founders, freelancers, and small teams choose the right software.",
+    "Hands-on reviews, comparisons, and practical guides for AI and SaaS software — helping content creators, founders, and small teams pick the right tools.",
 
-  // Your Hostinger domain (no trailing slash). Update after you buy it.
-  url: "https://www.yourdomain.com",
+  // Your Hostinger domain (no trailing slash).
+  url: "https://saaswisely.com",
 
   // The author — appears on About page and article bylines
   author: {
-    name: "Your Name",
-    role: "Founder & Editor",
-    bio: "I test SaaS and AI tools hands-on and write practical, no-fluff guides to help small businesses and creators pick software that actually saves time and money.",
-    // Put a square photo at /public/images/avatar.jpg (or keep the placeholder)
+    name: "Sam Wisely",
+    role: "Founder & Content Creator",
+    bio: "I'm a content creator who has tested and used dozens of AI and SaaS tools across writing, video, productivity, and marketing. I share honest, hands-on guides to help you choose software wisely.",
+    // Put a square photo at /public/images/avatar.jpg (or keep the branded SVG)
     avatar: "/images/avatar.svg",
   },
 
-  contactEmail: "hello@yourdomain.com",
+  contactEmail: "hello@saaswisely.com",
 
   // Social profiles (leave "" to hide)
   social: {
@@ -46,7 +46,7 @@ export const siteConfig = {
   ],
 
   // Date shown at the top of the legal pages
-  legalUpdated: "December 3, 2026",
+  legalUpdated: "December 5, 2026",
 };
 
 export type SiteConfig = typeof siteConfig;

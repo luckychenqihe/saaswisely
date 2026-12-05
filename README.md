@@ -1,6 +1,6 @@
-# ToolStack Insider: Affiliate Content Website
+# SaaS Wisely: Affiliate Content Website
 
-A fast, SEO-friendly affiliate/blog website built with **Next.js + MDX + Tailwind CSS**, designed to:
+A fast, SEO-friendly affiliate/blog website for **saaswisely.com** (by **Sam Wisely**), built with **Next.js + MDX + Tailwind CSS**, designed to:
 1. Get approved on **PartnerStack** (and other affiliate networks)
 2. Publish articles, reviews, and comparisons for marketing
 

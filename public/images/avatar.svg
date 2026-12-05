@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="60" fill="#d9eaff"/><circle cx="60" cy="48" r="22" fill="#2f6bff"/><path d="M20 108c6-22 22-34 40-34s34 12 40 34" fill="#2f6bff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f6bff" />
+      <stop offset="100%" stop-color="#1a43b8" />
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="url(#bg)" />
+  <text x="80" y="96" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-2">SW</text>
+</svg>

@@ -20,17 +20,17 @@ export default function AboutPage() {
           <div className="prose prose-slate max-w-none prose-headings:text-ink">
             <h2>Hi, I&apos;m {siteConfig.author.name}</h2>
             <p className="lead">{siteConfig.author.role} of {siteConfig.name}.</p>
-            {/* ✏️ PERSONALIZE: replace the paragraphs below with your own story */}
             <p>
-              I started {siteConfig.name} because choosing software is harder than it should be. Every tool claims to be
-              &ldquo;the all-in-one solution,&rdquo; pricing pages are confusing, and most reviews online are thin rewrites of
-              feature lists.
+              I started {siteConfig.name} to help creators, solo builders, and small teams cut through the noise of modern
+              software. New AI and SaaS tools launch every week, every landing page promises to &ldquo;10x your
+              workflow,&rdquo; and most online reviews barely scratch the surface.
             </p>
             <p>
-              My background is in digital marketing and running small online projects, where I&apos;ve personally used — and
-              paid for — dozens of SaaS products for project management, content creation, websites, and email marketing.
-              This site is where I share what I&apos;ve learned so founders, freelancers, and small teams can make faster,
-              better decisions.
+              As a content creator, I rely on AI and SaaS tools every single day — for researching topics, drafting scripts
+              and articles, organizing production calendars, building websites, and growing an audience. Over time, I&apos;ve
+              personally tested dozens of AI writing assistants, project managers, website builders, and marketing platforms.
+              {siteConfig.name} is where I document what actually works in real-world creative workflows, what isn&apos;t
+              worth the subscription, and how to choose the right stack wisely.
             </p>
 
             <h2>What you&apos;ll find here</h2>
