@@ -85,7 +85,11 @@ export default async function PostPage({ params }: Params) {
         <Disclosure />
 
         <div className="prose prose-slate max-w-none prose-headings:font-extrabold prose-headings:text-ink prose-a:text-brand-600">
-          <MDXRemote source={post.content} components={components} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+          <MDXRemote
+            source={post.content}
+            components={components}
+            options={{ blockJS: false, mdxOptions: { remarkPlugins: [remarkGfm] } }}
+          />
         </div>
 
         {post.tags.length > 0 && (
