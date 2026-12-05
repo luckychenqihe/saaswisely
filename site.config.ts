@@ -11,7 +11,7 @@ export const siteConfig = {
     "Hands-on reviews, comparisons, and practical guides for AI and SaaS software — helping content creators, founders, and small teams pick the right tools.",
 
   // Your Hostinger domain (no trailing slash).
-  url: "https://saaswisely.com",
+  url: "https://www.saaswisely.com",
 
   // The author — appears on About page and article bylines
   author: {
