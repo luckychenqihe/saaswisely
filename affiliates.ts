@@ -88,6 +88,24 @@ export const affiliateTools: AffiliateTool[] = [
     pricing: "Free up to 2,500 subscribers",
     bestFor: "Creators starting a newsletter",
   },
+  {
+    id: "descript",
+    name: "Descript",
+    url: "https://www.descript.com",
+    category: "AI Video & Audio",
+    description: "Edit videos and podcasts as easily as editing a text document, with AI studio sound and captions.",
+    pricing: "Free plan; paid from $16/mo",
+    bestFor: "YouTubers, podcasters, and talking-head tutorials",
+  },
+  {
+    id: "synthesia",
+    name: "Synthesia",
+    url: "https://www.synthesia.io",
+    category: "AI Video & Audio",
+    description: "Create studio-quality videos with realistic AI avatars and voiceovers in 140+ languages.",
+    pricing: "Free plan; paid from $18/mo",
+    bestFor: "Explainer videos, training, and faceless SaaS demos",
+  },
 ];
 
 export function getTool(id: string): AffiliateTool | undefined {
