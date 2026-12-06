@@ -27,7 +27,7 @@ export const siteConfig = {
   // Social profiles (leave "" to hide)
   social: {
     twitter: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/qihechen",
     youtube: "",
     github: "",
   },
